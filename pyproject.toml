@@ -1,0 +1,17 @@
+[project]
+name = "neural-instruction-scheduling"
+version = "0.1.0"
+description = "RL-based instruction scheduler for x86-64 basic blocks"
+requires-python = ">=3.11"
+dependencies = [
+    "capstone>=5.0.7",
+    "fastapi>=0.136.0",
+    "modal>=1.4.0",
+    "numpy>=2.4.2",
+    "pyyaml>=6.0.3",
+    "ray[data]>=2.54.1",
+    "torch>=2.11.0",
+    "tqdm>=4.67.3",
+    "uvicorn>=0.44.0",
+    "wandb>=0.25.1",
+]

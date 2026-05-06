@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+
+# generated locally — see README setup
+data/
+checkpoints/
+results/
+wandb/
+
+# uv lockfile is regenerated on first `uv sync`
+uv.lock
